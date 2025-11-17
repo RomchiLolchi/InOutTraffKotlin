@@ -1,0 +1,49 @@
+[versions]
+androidx-lifecycle = "2.9.5"
+composeHotReload = "1.0.0-rc02"
+composeMultiplatform = "1.9.1"
+junit = "4.13.2"
+kotlin = "2.2.20"
+kotlinx-coroutines = "1.10.2"
+kotlin-navigation = "2.9.1"
+koin = "4.1.1"
+dataframe = "1.0.0-dev-8856"
+pgsql-jdbc = "42.7.8"
+compose-table="1.0.1"
+res = "1.10.0-beta01"
+plot-kernel = "4.11.2"
+plot-multi = "4.7.3"
+plot-compose = "3.0.0"
+
+[libraries]
+kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
+kotlin-testJunit = { module = "org.jetbrains.kotlin:kotlin-test-junit", version.ref = "kotlin" }
+junit = { module = "junit:junit", version.ref = "junit" }
+androidx-lifecycle-viewmodelCompose = { module = "org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "androidx-lifecycle" }
+androidx-lifecycle-runtimeCompose = { module = "org.jetbrains.androidx.lifecycle:lifecycle-runtime-compose", version.ref = "androidx-lifecycle" }
+kotlinx-coroutinesCore = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
+kotlinx-coroutinesSwing = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-swing", version.ref = "kotlinx-coroutines" }
+
+kotlin-navigation = { module = "org.jetbrains.androidx.navigation:navigation-compose", version.ref = "kotlin-navigation" }
+
+koin-core = { module = "io.insert-koin:koin-core", version.ref = "koin" }
+koin-compose = { module = "io.insert-koin:koin-compose", version.ref = "koin" }
+koin-compose-viewmodel = { module = "io.insert-koin:koin-compose-viewmodel", version.ref = "koin" }
+koin-compose-viewmodel-navigation = { module = "io.insert-koin:koin-compose-viewmodel-navigation", version.ref = "koin" }
+
+jdbc-dataframe = { module = "org.jetbrains.kotlinx:dataframe-jdbc", version.ref = "dataframe" }
+jdbc-pgsql = { module = "org.postgresql:postgresql", version.ref = "pgsql-jdbc" }
+
+compose-table = { module = "com.github.zakgof:table", version.ref = "compose-table" }
+
+components-res = { module = "org.jetbrains.compose.components:components-resources", version.ref = "res" }
+
+plot-kernel = { module = "org.jetbrains.lets-plot:lets-plot-kotlin-kernel", version.ref = "plot-kernel" }
+plot-multi = { module = "org.jetbrains.lets-plot:lets-plot-common", version.ref = "plot-multi" }
+plot-compose = { module = "org.jetbrains.lets-plot:lets-plot-compose", version.ref = "plot-compose" }
+
+[plugins]
+composeHotReload = { id = "org.jetbrains.compose.hot-reload", version.ref = "composeHotReload" }
+composeMultiplatform = { id = "org.jetbrains.compose", version.ref = "composeMultiplatform" }
+composeCompiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
